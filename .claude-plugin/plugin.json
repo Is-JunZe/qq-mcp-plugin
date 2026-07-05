@@ -1,0 +1,12 @@
+{
+  "name": "qq",
+  "description": "QQ MCP Server — 通过 Claude Code 自动发送 QQ 消息。支持搜索好友并发送文字消息，基于 Windows UI 自动化。",
+  "version": "1.0.0",
+  "keywords": [
+    "qq",
+    "messaging",
+    "automation",
+    "windows",
+    "mcp"
+  ]
+}
