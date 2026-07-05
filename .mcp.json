@@ -1,8 +1,3 @@
 {
-  "mcpServers": {
-    "qq": {
-      "command": "python",
-      "args": ["${CLAUDE_PLUGIN_ROOT}/server.py"]
-    }
-  }
+  "mcpServers": {}
 }
